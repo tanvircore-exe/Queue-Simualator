@@ -18,8 +18,7 @@ Course project for CSE (Data Structure)
 
 ## How to Run
 ```bash
-gcc Project207.c -o queue
-./queue
+gcc QueueSimulator.c -o queue./queue
 ```
 On Windows, run `queue.exe` or open the file in Code::Blocks. Screen clearing uses `cls`, so it is designed for Windows.
 
