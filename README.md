@@ -2,7 +2,7 @@
 
 A console application in C that simulates a single service counter with one first-come, first-served queue.
 
-Course project for CSE207 (Data Structure), Fall 2026.
+Course project for CSE (Data Structure)
 
 ## Features
 - Add customers with auto-generated IDs
